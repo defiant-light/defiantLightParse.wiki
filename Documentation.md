@@ -1,10 +1,5 @@
 Welcome to the defiantLightParse wiki!
 
-### Table of Contents
-
-1. [Public APIs/Libraries used](#Public APIs/Libraries used)
-1. [Application Flow](#Application Flow)
-
 ## Public APIs/Libraries used
 
 **Express**
