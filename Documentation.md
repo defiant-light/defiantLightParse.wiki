@@ -7,16 +7,16 @@ Welcome to the defiantLightParse wiki!
 
 ## Public APIs/Libraries used
 
-Express
+**Express**
 
-Parse
+**Parse**
 
-Mandrill
+**Mandrill**
 
 - Allows for creating, sending, and tracking emails
 - We used Mandrill to send buyers their purchased digital content via email attachments
 
-ChanceJS
+**ChanceJS**
 
 - Creates a randomly generated sequence of numbers, characters, strings, etc.
 - Based on the one product we are selling right now, we used ChanceJS to randomly generate short Edgar Allen Poe poems. 
