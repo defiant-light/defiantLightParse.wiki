@@ -7,7 +7,7 @@ Welcome to the defiantLightParse wiki!
 **Parse**
 
 **Coinbase**
-- used to receive and process bitcoin transactions
+- Used to receive and process bitcoin transactions
 
 **Mandrill**
 
