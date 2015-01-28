@@ -6,6 +6,9 @@ Welcome to the defiantLightParse wiki!
 
 **Parse**
 
+**Coinbase**
+- used to receive and process bitcoin transactions
+
 **Mandrill**
 
 - Allows for creating, sending, and tracking emails
@@ -19,8 +22,5 @@ Welcome to the defiantLightParse wiki!
 ## Application Flow
 
 1. User clicks on the 'Pay with Bitcoin' button.
-1. Request gets sent to Coinbase API 
-1. Request gets sent to Parse
-1. After Email and Bitcoin ID get validated, Background job runs because of 10 or so minute lagtime between payment and process of payment.
-1. Once payment is processed, Mandrill sends out an email to buyer.
-
+1. Coinbase will get the order. Once the order has been fully cleared, Coinbase will send a message to the url we provide with some data about the transaction.
+1. Url will be set up to extract email of customer, generate content, and put content into the body of an email to send off.
